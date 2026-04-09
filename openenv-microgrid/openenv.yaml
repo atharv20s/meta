@@ -1,0 +1,9 @@
+name: microgrid-manager
+version: "1.0.0"
+description: "A Microgrid Desk Job Environment. The agent must successfully manage energy profiles, fix RL configurations, and schedule dispatches."
+tags:
+  - openenv
+  - reinforcement-learning
+  - microgrid
+  - energy-management
+entrypoint: server.env:MicrogridEnv
